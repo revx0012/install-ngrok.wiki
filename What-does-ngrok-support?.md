@@ -55,8 +55,6 @@ arm64 (which is aarch64)
 
 arm   (which includes armv6, armv7 and armv8 maybe armv9)
 
-aarch32 (which is armhf)
-
 x86_64 (which is amd64)
 
 i686 (which is 386)
