@@ -53,7 +53,7 @@ s390x
 
 arm64 (which is aarch64)
 
-arm   (which includes armv6, armv7 and armv8 maybe armv9)
+arm   (which includes armv6, armv7 armv8 and armv71.)
 
 x86_64 (which is amd64)
 
