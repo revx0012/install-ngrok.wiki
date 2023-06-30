@@ -1,6 +1,11 @@
-
+# Git
 
 if you don't want to do wget or curl to get the script, i recommend using git let me show you
+
+
+# Note
+
+You need to have git, if you don't have one just type `pkg install git -y`
 
 # Commands on termux
 
