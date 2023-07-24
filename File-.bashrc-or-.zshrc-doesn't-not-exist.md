@@ -6,7 +6,9 @@ echo $SHELL
 ```
 Now it may show something like this:
 `/data/data/com.termux/files/usr/bin/zsh`
+
 or
+
 `/data/data/com.termux/files/usr/bin/bash`
 
 # Solving
